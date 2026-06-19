@@ -1,0 +1,13 @@
+.venv
+venv
+__pycache__
+.pytest_cache
+dist
+build
+logs
+.git
+.env
+tests
+examples
+scripts
+*.egg-info

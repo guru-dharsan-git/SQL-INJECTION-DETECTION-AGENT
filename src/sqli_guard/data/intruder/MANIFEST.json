@@ -1,0 +1,113 @@
+{
+  "source": "https://github.com/swisskyrepo/PayloadsAllTheThings/tree/5443cbde384134094f25b1b440695757a2803d55/SQL%20Injection/Intruder",
+  "repository": "https://github.com/swisskyrepo/PayloadsAllTheThings",
+  "commit": "5443cbde384134094f25b1b440695757a2803d55",
+  "fetched_at": "2026-06-19T13:54:10.627239+00:00",
+  "files": [
+    {
+      "name": "Auth_Bypass.txt",
+      "bytes": 1202,
+      "sha256": "37c699933b6985816b53235d21efbcd89a6c3fa7538abab913bc6796ca481d9e"
+    },
+    {
+      "name": "Auth_Bypass2.txt",
+      "bytes": 1873,
+      "sha256": "40f2e77d466ae55f782440a8b625df8930800f7599afe5f3bb4ac648794b9291"
+    },
+    {
+      "name": "FUZZDB_MSSQL-WHERE_Time.txt",
+      "bytes": 1241,
+      "sha256": "a76872a8eec369cf3ff33dc376f01e85b67f9b8781e880d97ca930744e0d20a7"
+    },
+    {
+      "name": "FUZZDB_MSSQL.txt",
+      "bytes": 1059,
+      "sha256": "7fc722e2eab2cbbc1917fb2cce6612c1eff2c9f66d344a9e374e41616791ab1f"
+    },
+    {
+      "name": "FUZZDB_MSSQL_Enumeration.txt",
+      "bytes": 716,
+      "sha256": "10c0af74813d643a1388b8a7db8370c1505551f7868acb44ad48f212a43375ac"
+    },
+    {
+      "name": "FUZZDB_MYSQL.txt",
+      "bytes": 108,
+      "sha256": "f4aa035bf77a5faf6fb1f558a5043653ffbfa707ca05e433ccc42b6d1bc16c04"
+    },
+    {
+      "name": "FUZZDB_MySQL-WHERE_Time.txt",
+      "bytes": 1844,
+      "sha256": "46b57b87025e82cf0839b61fb46dc6c909d3f0e9cc00fc91d48ed1fd3e31a077"
+    },
+    {
+      "name": "FUZZDB_MySQL_ReadLocalFiles.txt",
+      "bytes": 210,
+      "sha256": "069d26198474bdf4ec7fdb4d6cdcafb5176a7ddd7b726a89ba48afdc429cd3a9"
+    },
+    {
+      "name": "FUZZDB_Oracle.txt",
+      "bytes": 7874,
+      "sha256": "8a0948085c1bb96074d3f58eeb0a2ddaedf21fb2d90c6855302727dd5dd14029"
+    },
+    {
+      "name": "FUZZDB_Postgres_Enumeration.txt",
+      "bytes": 694,
+      "sha256": "aff0caaefefdb835bb799fb31ef7e77a81421d181d59c32a6e9850dcb3178dd7"
+    },
+    {
+      "name": "Generic_ErrorBased.txt",
+      "bytes": 2928,
+      "sha256": "0db851ce365ffa9042b0609f692abc5e06e39c1af175503f12a9ae58e2459b32"
+    },
+    {
+      "name": "Generic_Fuzz.txt",
+      "bytes": 90,
+      "sha256": "57dc54806d681efb0e2c990a9688202dab5152a759eba8489f56a87029e403b8"
+    },
+    {
+      "name": "Generic_TimeBased.txt",
+      "bytes": 2529,
+      "sha256": "5151d74486f125e2cea74c5a4883036680892f36df2bd9aaa40fa42ecacda810"
+    },
+    {
+      "name": "Generic_UnionSelect.txt",
+      "bytes": 37386,
+      "sha256": "97c0c29b5a7dd86522968f697aa945c99279a46bcfdc23abc91380b5843ddf10"
+    },
+    {
+      "name": "SQL-Injection",
+      "bytes": 1117,
+      "sha256": "1d51160e3359506768927e68b8003bb69e3c70aabfd596dd600fdcdfb29bf137"
+    },
+    {
+      "name": "SQLi_Polyglots.txt",
+      "bytes": 348,
+      "sha256": "06891d333220a7094ff6623a3d03224738c672fc3977b6d4a9f8de91c77c4bdf"
+    },
+    {
+      "name": "payloads-sql-blind-MSSQL-INSERT",
+      "bytes": 6106,
+      "sha256": "a0b05510f01021773a34685eb0f70cc9360d64d54d8acd20ea0d85dedd8d7757"
+    },
+    {
+      "name": "payloads-sql-blind-MSSQL-WHERE",
+      "bytes": 1242,
+      "sha256": "7d5eef5bd45c1369e3567c4c0d9998a118c4180d6660208b27b24574a0aa20ef"
+    },
+    {
+      "name": "payloads-sql-blind-MySQL-INSERT",
+      "bytes": 6348,
+      "sha256": "e746d2830d993931f5e09048e37be9908014cb7bbc141e06a902a33ae8c88e4b"
+    },
+    {
+      "name": "payloads-sql-blind-MySQL-ORDER_BY",
+      "bytes": 1521,
+      "sha256": "1b3243e360f0508423ce73e805d7e65a30cd664c0f30fd6af6e9e0f6c995937a"
+    },
+    {
+      "name": "payloads-sql-blind-MySQL-WHERE",
+      "bytes": 1845,
+      "sha256": "ec1afee40908cd575d491846d3c0728e9a4d1d4e87986d161b11c98def5d3715"
+    }
+  ]
+}
